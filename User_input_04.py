@@ -1,0 +1,7 @@
+'''User input types of data: int, float, complex, bool, str, list, tuple, set, dict.'''
+'''1. INT: int is a data type that represents whole numbers. It can be positive, negative, or zero. Syntax: int(input("Enter an integer: "))'''
+'''2. FLOAT: float is a data type that represents decimal numbers. It can be positive, negative, or zero. Syntax: float(input("Enter a float: "))'''
+'''3. COMPLEX: complex is a data type that represents complex numbers. It consists of a real part and an imaginary part. Syntax: complex(input("Enter a complex number: "))'''
+'''4. BOOL: bool is a data type that represents boolean values. It can be either True or False. Syntax: bool(input("Enter a boolean value (True/False): "))'''
+'''5. STR: str is a data type that represents a sequence of characters. It can be enclosed in single quotes, double quotes, or triple quotes. Syntax: str(input("Enter a string: "))'''
+'''6. LIST: list is a data type that represents an ordered collection of items. It can contain elements of different data types. Syntax: list(input("Enter a list of items separated by commas: ").split(","))'''
